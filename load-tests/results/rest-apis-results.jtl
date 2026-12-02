@@ -1,0 +1,833 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1796219761953,1016,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-1,text,true,,2514,138,12,12,http://127.0.0.1:8000/api/events/published,1016,0,22
+1796219761971,998,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-2,text,true,,2514,138,12,12,http://127.0.0.1:8000/api/events/published,998,0,4
+1796219763163,1079,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-14,text,true,,2514,138,24,24,http://127.0.0.1:8000/api/events/published,1079,0,1
+1796219763264,1002,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-15,text,true,,2514,138,25,25,http://127.0.0.1:8000/api/events/published,1002,0,1
+1796219762268,2599,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-5,text,true,,2514,138,31,31,http://127.0.0.1:8000/api/events/published,2599,0,1
+1796219762070,2815,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-3,text,true,,2514,138,31,31,http://127.0.0.1:8000/api/events/published,2815,0,0
+1796219762171,2725,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-4,text,true,,2514,138,31,31,http://127.0.0.1:8000/api/events/published,2725,0,1
+1796219762470,2759,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-7,text,true,,2514,138,34,34,http://127.0.0.1:8000/api/events/published,2759,0,1
+1796219762667,2574,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-9,text,true,,2514,138,34,34,http://127.0.0.1:8000/api/events/published,2573,0,2
+1796219762567,2679,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-8,text,true,,2514,138,34,34,http://127.0.0.1:8000/api/events/published,2679,0,1
+1796219762369,2883,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-6,text,true,,2514,138,34,34,http://127.0.0.1:8000/api/events/published,2883,0,2
+1796219762767,2772,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-10,text,true,,2514,138,37,37,http://127.0.0.1:8000/api/events/published,2772,0,1
+1796219762967,2603,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-12,text,true,,2514,138,38,38,http://127.0.0.1:8000/api/events/published,2603,0,1
+1796219763366,2229,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-16,text,true,,2514,138,38,38,http://127.0.0.1:8000/api/events/published,2229,0,1
+1796219762971,2624,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-2,text,true,,2514,138,38,38,http://127.0.0.1:8000/api/events/published,2624,0,0
+1796219763461,2135,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-17,text,true,,2514,138,38,38,http://127.0.0.1:8000/api/events/published,2135,0,1
+1796219762867,2729,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-11,text,true,,2514,138,38,38,http://127.0.0.1:8000/api/events/published,2729,0,1
+1796219762972,2636,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-1,text,true,,2514,138,38,38,http://127.0.0.1:8000/api/events/published,2636,0,0
+1796219763063,2881,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-13,text,true,,2514,138,41,41,http://127.0.0.1:8000/api/events/published,2880,0,1
+1796219763561,2606,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-18,text,true,,2514,138,44,44,http://127.0.0.1:8000/api/events/published,2605,0,1
+1796219763665,2858,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-19,text,true,,2514,138,47,47,http://127.0.0.1:8000/api/events/published,2858,0,1
+1796219763762,2762,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-20,text,true,,2514,138,47,47,http://127.0.0.1:8000/api/events/published,2762,0,0
+1796219763861,2665,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-21,text,true,,2514,138,47,47,http://127.0.0.1:8000/api/events/published,2665,0,1
+1796219763964,2563,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-22,text,true,,2514,138,47,47,http://127.0.0.1:8000/api/events/published,2563,0,0
+1796219764060,2827,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-23,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,2827,0,1
+1796219764160,2732,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-24,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,2732,0,1
+1796219764262,2637,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-25,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,2637,0,1
+1796219764243,2657,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-14,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,2657,0,0
+1796219764363,2560,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-26,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,2560,0,1
+1796219764266,2657,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-15,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,2657,0,0
+1796219764462,2964,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-27,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,2964,0,1
+1796219764562,2866,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-28,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,2866,0,1
+1796219764658,2771,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-29,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,2771,0,1
+1796219764760,3062,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-30,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,3062,0,1
+1796219764857,2966,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-31,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,2966,0,0
+1796219764868,2986,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-5,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,2986,0,0
+1796219764959,2897,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-32,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,2896,0,1
+1796219764896,3308,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-4,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,3308,0,0
+1796219764886,3319,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-3,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,3319,0,0
+1796219765059,3213,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-33,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,3213,0,1
+1796219765241,3032,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-9,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,3032,0,0
+1796219765160,3633,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-34,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,3633,0,2
+1796219765229,3566,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-7,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,3566,0,0
+1796219765247,3549,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-8,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,3549,0,0
+1796219765253,3578,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-6,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,3578,0,0
+1796219765358,3474,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-36,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,3474,0,1
+1796219765259,3896,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-35,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,3896,0,1
+1796219765459,3697,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-37,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,3697,0,1
+1796219765539,3638,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-10,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,3638,0,0
+1796219765595,3583,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-16,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,3583,0,0
+1796219765571,4053,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-12,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,4053,0,0
+1796219765558,4068,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-38,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,4068,0,0
+1796219765596,4455,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-11,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,4455,0,0
+1796219765596,4456,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-2,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,4456,0,0
+1796219765596,4457,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-17,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,4457,0,0
+1796219765608,4447,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-1,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,4447,0,0
+1796219765657,4441,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-39,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,4441,0,1
+1796219765754,4446,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-40,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,4446,0,1
+1796219765854,4347,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-41,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,4347,0,1
+1796219765944,4564,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-13,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,4564,0,0
+1796219765957,4554,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-42,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,4554,0,1
+1796219766057,4930,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-43,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,4930,0,1
+1796219766167,4821,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-18,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,4821,0,0
+1796219766253,5061,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-45,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,5061,0,1
+1796219766157,5158,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-44,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,5158,0,2
+1796219766354,4962,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-46,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,4962,0,1
+1796219766453,4864,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-47,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,4864,0,1
+1796219766524,4862,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-19,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,4862,0,0
+1796219766524,4905,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-20,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,4905,0,0
+1796219766526,4904,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-21,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,4904,0,0
+1796219766527,4987,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-22,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,4987,0,0
+1796219766553,4963,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-48,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,4963,0,0
+1796219766655,5650,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-49,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,5650,0,0
+1796219766754,5551,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-50,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,5551,0,1
+1796219766887,5732,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-23,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,5732,0,0
+1796219766893,5726,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-24,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,5726,0,0
+1796219766900,5720,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-25,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,5720,0,0
+1796219766900,5721,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-14,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,5721,0,0
+1796219766924,5739,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-15,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,5739,0,0
+1796219766923,5859,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-26,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,5858,0,0
+1796219767428,5355,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-27,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,5355,0,0
+1796219767429,5419,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-28,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,5419,0,0
+1796219767430,5419,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-29,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,5419,0,0
+1796219767823,5819,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-30,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,5819,0,0
+1796219767824,5819,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-31,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,5819,0,0
+1796219767856,6062,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-5,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,6062,0,0
+1796219767857,6062,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-32,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,6062,0,0
+1796219768206,5714,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-4,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,5714,0,0
+1796219768206,5716,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-3,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,5716,0,0
+1796219768274,5666,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-9,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,5666,0,0
+1796219768796,5252,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-7,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,5252,0,0
+1796219768795,5254,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-34,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,5254,0,0
+1796219768797,5329,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-8,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,5329,0,0
+1796219768832,5295,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-6,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,5295,0,0
+1796219768833,6146,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-36,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,6146,0,0
+1796219769157,5822,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-35,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,5822,0,0
+1796219769158,6051,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-37,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,6051,0,0
+1796219768274,6936,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-33,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,6936,0,0
+1796219769178,6033,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-10,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,6033,0,0
+1796219769179,6033,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-16,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,6033,0,0
+1796219769626,5603,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-12,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,5603,0,0
+1796219770053,5185,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-11,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,5185,0,0
+1796219769627,5612,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-38,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,5612,0,0
+1796219770053,5284,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-2,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,5284,0,0
+1796219770055,5283,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-17,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,5283,0,0
+1796219770056,6240,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-1,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,6240,0,0
+1796219770099,6198,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-39,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,6198,0,0
+1796219770203,6285,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-41,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,6285,0,0
+1796219770202,6287,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-40,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,6287,0,0
+1796219770510,5979,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-13,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,5979,0,0
+1796219770512,5978,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-42,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,5978,0,0
+1796219770989,5518,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-43,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,5518,0,0
+1796219770989,5557,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-18,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,5557,0,0
+1796219771315,5232,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-45,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,5232,0,0
+1796219771317,5272,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-46,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,5272,0,0
+1796219771387,5203,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-19,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,5203,0,0
+1796219771318,6284,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-47,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,6284,0,0
+1796219771316,6286,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-44,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,6286,0,0
+1796219771431,6357,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-20,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,6357,0,0
+1796219771432,6357,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-21,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,6357,0,0
+1796219771516,6275,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-22,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,6275,0,0
+1796219771517,6275,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-48,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,6275,0,0
+1796219772620,5183,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-24,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,5183,0,0
+1796219772305,5517,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-49,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,5517,0,0
+1796219772306,5517,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-50,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,5517,0,0
+1796219772619,5290,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-23,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,5290,0,0
+1796219772620,5290,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-25,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,5290,0,0
+1796219772622,6306,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-14,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,6305,0,0
+1796219772663,6265,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-15,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,6265,0,0
+1796219772782,6289,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-26,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,6289,0,0
+1796219772782,6291,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-27,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,6291,0,0
+1796219777790,1285,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-22,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,1285,0,0
+1796219772848,6229,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-29,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,6229,0,0
+1796219773919,5167,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-4,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,5167,0,0
+1796219773642,5465,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-31,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,5465,0,0
+1796219773921,5186,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-3,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,5186,0,0
+1796219773641,5516,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-30,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,5516,0,0
+1796219773917,5240,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-5,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,5240,0,0
+1796219773918,6306,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-32,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,6306,0,0
+1796219773940,6285,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-9,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,6285,0,0
+1796219774048,6340,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-7,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,6340,0,0
+1796219774048,6341,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-34,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,6341,0,0
+1796219774126,6264,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-6,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,6264,0,0
+1796219774125,6266,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-8,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,6266,0,0
+1796219774978,5471,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-36,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,5471,0,0
+1796219775211,5251,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-16,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,5251,0,0
+1796219774978,5485,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-35,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,5485,0,0
+1796219775209,5276,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-33,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,5276,0,0
+1796219775209,5277,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-37,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,5277,0,0
+1796219775228,6293,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-12,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,6293,0,0
+1796219775210,6311,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-10,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,6311,0,0
+1796219775237,6487,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-11,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,6487,0,0
+1796219775238,6489,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-38,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,6489,0,0
+1796219775337,6392,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-2,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,6392,0,0
+1796219775337,6392,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-17,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,6392,0,0
+1796219776296,5444,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-1,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,5444,0,0
+1796219776297,5459,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-39,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,5459,0,0
+1796219776489,5268,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-13,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,5268,0,0
+1796219776487,5282,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-41,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,5282,0,0
+1796219776488,5282,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-40,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,5282,0,0
+1796219776489,6454,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-42,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,6454,0,0
+1796219776506,6437,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-43,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,6437,0,0
+1796219776546,6574,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-45,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,6574,0,0
+1796219776588,6532,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-46,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,6532,0,0
+1796219776545,6576,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-18,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,6575,0,0
+1796219776589,6533,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-19,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,6533,0,0
+1796219777788,5336,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-20,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5336,0,0
+1796219777804,5322,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-24,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5322,0,0
+1796219777791,5338,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-48,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5338,0,0
+1796219777789,5352,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-21,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5352,0,0
+1796219777823,5319,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-50,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5319,0,0
+1796219777602,5541,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-44,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5541,0,0
+1796219777601,5543,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-47,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,5543,0,0
+1796219777822,6590,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-49,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6590,0,0
+1796219772848,11569,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-28,text,true,,2514,138,50,50,http://127.0.0.1:8000/api/events/published,11569,0,0
+1796219777909,6509,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-23,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6509,0,0
+1796219777910,6509,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-25,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6509,0,0
+1796219778929,5492,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-14,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5492,0,0
+1796219779077,5346,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-29,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5346,0,0
+1796219779107,5320,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-31,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5320,0,0
+1796219779071,5358,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-26,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5358,0,0
+1796219779107,5334,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-3,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5334,0,0
+1796219779076,5367,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-22,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5367,0,0
+1796219778929,5515,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-15,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5515,0,0
+1796219779158,5719,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-5,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5719,0,0
+1796219779157,6579,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-30,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6579,0,0
+1796219779086,6651,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-4,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6651,0,0
+1796219779073,6665,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-27,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6665,0,0
+1796219780388,5352,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-7,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5352,0,0
+1796219780224,5524,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-32,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5524,0,0
+1796219780226,5529,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-9,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5529,0,0
+1796219780391,5369,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-8,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5369,0,0
+1796219780463,5304,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-35,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5304,0,0
+1796219780390,5378,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-6,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5378,0,0
+1796219780389,5381,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-34,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5381,0,0
+1796219780462,5320,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-16,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5320,0,0
+1796219780486,6540,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-33,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6540,0,0
+1796219780486,6541,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-37,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6541,0,0
+1796219780450,6581,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-36,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6581,0,0
+1796219781521,5511,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-12,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5511,0,0
+1796219781522,5511,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-10,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5511,0,0
+1796219781740,5298,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-1,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5298,0,0
+1796219781729,5327,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-2,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5327,0,0
+1796219781725,5337,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-11,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5337,0,0
+1796219781728,5335,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-38,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5335,0,0
+1796219781758,5306,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-13,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5306,0,0
+1796219781756,5317,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-39,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5317,0,0
+1796219781770,6584,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-41,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6584,0,0
+1796219781729,6626,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-17,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6626,0,0
+1796219782944,5423,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-42,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5423,0,0
+1796219781770,6597,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-40,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6597,0,0
+1796219782945,5425,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-43,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5425,0,0
+1796219783125,5246,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-20,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5246,0,0
+1796219783121,5261,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-46,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5261,0,0
+1796219783122,5266,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-18,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5265,0,0
+1796219783121,5268,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-45,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5268,0,0
+1796219783123,5268,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-19,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5267,0,0
+1796219783127,5274,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-24,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5274,0,0
+1796219783130,6520,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-48,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6520,0,0
+1796219783143,6509,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-50,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6509,0,0
+1796219783142,6514,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-21,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6514,0,0
+1796219783145,6524,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-47,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6524,0,0
+1796219783144,6532,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-44,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6532,0,0
+1796219784413,5264,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-49,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5264,0,0
+1796219784420,5262,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-23,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5262,0,0
+1796219784419,5277,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-28,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5277,0,0
+1796219784421,5276,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-25,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5276,0,0
+1796219784422,5277,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-14,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5277,0,0
+1796219784428,5286,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-31,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5286,0,0
+1796219784430,6558,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-26,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6558,0,0
+1796219784424,6565,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-29,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6565,0,0
+1796219784443,6558,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-3,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6558,0,0
+1796219784444,6558,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-22,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6558,0,0
+1796219784878,6133,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-5,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6133,0,0
+1796219784445,6567,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-15,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6567,0,0
+1796219785738,5294,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-4,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5294,0,0
+1796219785741,5295,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-7,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5295,0,0
+1796219785738,5299,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-30,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5299,0,0
+1796219785750,5288,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-32,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5288,0,0
+1796219785739,5315,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-27,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5315,0,0
+1796219785756,6573,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-9,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6573,0,0
+1796219785762,6571,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-8,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6570,0,0
+1796219785769,6570,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-6,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6570,0,0
+1796219785768,6572,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-35,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6572,0,0
+1796219787032,5308,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-36,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5308,0,0
+1796219787027,5315,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-37,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5315,0,0
+1796219785783,6587,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-16,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6587,0,0
+1796219785771,6604,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-34,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6604,0,0
+1796219787026,5349,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-33,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5349,0,0
+1796219787033,5344,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-12,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5344,0,0
+1796219787039,5346,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-1,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5346,0,0
+1796219787034,6601,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-10,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6601,0,0
+1796219787063,6573,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-11,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6573,0,0
+1796219787056,6589,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-2,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6589,0,0
+1796219787064,6586,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-38,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6586,0,0
+1796219787065,6588,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-13,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6588,0,0
+1796219787074,6581,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-39,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6581,0,0
+1796219788354,5307,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-41,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5307,0,0
+1796219788355,5311,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-17,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5311,0,0
+1796219788366,5302,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-42,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5302,0,0
+1796219788367,5303,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-40,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5303,0,0
+1796219788369,5318,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-43,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5318,0,0
+1796219788387,6547,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-18,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6547,0,0
+1796219788382,6553,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-46,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6553,0,0
+1796219788370,6577,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-20,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6577,0,0
+1796219788388,6561,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-45,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6561,0,0
+1796219788390,6562,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-19,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6562,0,0
+1796219788400,6565,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-24,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6565,0,0
+1796219789650,5328,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-48,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5328,0,0
+1796219789651,5339,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-50,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5339,0,0
+1796219789668,5323,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-47,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5323,0,0
+1796219789696,5297,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-28,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5297,0,0
+1796219789675,5346,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-44,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5346,0,0
+1796219789655,6612,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-21,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6612,0,0
+1796219789676,6591,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-49,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6591,0,0
+1796219789681,6605,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-23,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6605,0,0
+1796219789696,6590,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-25,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6590,0,0
+1796219789698,6590,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-14,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6590,0,0
+1796219791002,5300,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-22,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5300,0,0
+1796219791000,5314,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-3,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5314,0,0
+1796219791011,5315,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-15,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5315,0,0
+1796219791011,5316,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-5,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5316,0,0
+1796219790988,5340,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-29,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5340,0,0
+1796219791035,5315,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-7,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5315,0,0
+1796219789713,7870,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-31,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,7870,0,0
+1796219791032,6552,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-4,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6552,0,0
+1796219790988,6601,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-26,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6601,0,0
+1796219791036,6554,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-30,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6554,0,0
+1796219792338,5254,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-6,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5254,0,0
+1796219791037,6570,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-32,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6569,0,0
+1796219791053,6578,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-27,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6578,0,0
+1796219792329,5307,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-9,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5307,0,0
+1796219792341,5297,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-36,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5297,0,0
+1796219792333,5306,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-8,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5306,0,0
+1796219792375,5280,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-33,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5280,0,0
+1796219792342,6531,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-37,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6531,0,0
+1796219792369,6505,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-16,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6505,0,0
+1796219792374,6518,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-34,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6518,0,0
+1796219792339,6554,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-35,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6554,0,0
+1796219792377,6517,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-12,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6517,0,0
+1796219792385,6510,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-1,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6510,0,0
+1796219793636,5272,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-10,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5272,0,0
+1796219793637,5272,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-11,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5272,0,0
+1796219793646,5267,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-2,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5267,0,0
+1796219793650,5264,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-38,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5264,0,0
+1796219793654,5319,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-13,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5319,0,0
+1796219793655,6539,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-39,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6539,0,0
+1796219793668,6528,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-42,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6528,0,0
+1796219793661,6559,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-41,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6559,0,0
+1796219793667,6553,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-17,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6553,0,0
+1796219794934,5289,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-18,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5289,0,0
+1796219793670,6555,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-40,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6555,0,0
+1796219793687,6563,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-43,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6563,0,0
+1796219794935,5316,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-46,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5316,0,0
+1796219794947,5328,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-20,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5328,0,0
+1796219794952,5324,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-19,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5324,0,0
+1796219794949,5358,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-45,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5358,0,0
+1796219794991,6559,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-47,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6559,0,0
+1796219794965,6585,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-24,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6585,0,0
+1796219794978,6573,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-48,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6573,0,0
+1796219794990,6573,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-50,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6573,0,0
+1796219796267,5297,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-49,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5296,0,0
+1796219795021,6545,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-44,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6545,0,0
+1796219794993,6576,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-28,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6576,0,0
+1796219796288,5288,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-14,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5288,0,0
+1796219796302,5279,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-22,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5279,0,0
+1796219796287,5295,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-25,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5295,0,0
+1796219796314,5593,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-3,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,5593,0,0
+1796219796286,6586,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-23,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6586,0,0
+1796219796267,6606,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-21,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6606,0,0
+1796219796327,6547,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-15,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6547,0,0
+1796219796327,6551,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-5,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6551,0,0
+1796219796329,6550,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-29,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6550,0,0
+1796219796350,6530,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-7,text,true,,7857,138,50,50,http://127.0.0.1:8000/api/events/completed,6530,0,0
+1796219797585,5298,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-4,text,true,,3464,257,50,50,http://127.0.0.1:8000/api/venues/,1,0,0
+1796219797585,1,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-4,,true,,153,128,50,50,http://127.0.0.1:8000/api/venues,1,0,0
+1796219797587,5296,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-4,text,true,,3311,129,50,50,http://127.0.0.1:8000/api/venues/,5296,0,0
+1796219797584,5326,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-31,text,true,,3464,257,50,50,http://127.0.0.1:8000/api/venues/,2,0,0
+1796219797584,2,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-31,,true,,153,128,50,50,http://127.0.0.1:8000/api/venues,2,0,0
+1796219797586,5324,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-31,text,true,,3311,129,50,50,http://127.0.0.1:8000/api/venues/,5324,0,0
+1796219797590,5321,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-26,text,true,,3464,257,50,50,http://127.0.0.1:8000/api/venues/,2,0,0
+1796219797590,2,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-26,,true,,153,128,50,50,http://127.0.0.1:8000/api/venues,2,0,0
+1796219797593,5318,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-26,text,true,,3311,129,50,50,http://127.0.0.1:8000/api/venues/,5318,0,0
+1796219797591,5324,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-30,text,true,,3464,257,50,50,http://127.0.0.1:8000/api/venues/,3,0,0
+1796219797591,3,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-30,,true,,153,128,50,50,http://127.0.0.1:8000/api/venues,3,0,0
+1796219797594,5321,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-30,text,true,,3311,129,50,50,http://127.0.0.1:8000/api/venues/,5321,0,0
+1796219801565,1351,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-49,text,true,,3464,257,50,50,http://127.0.0.1:8000/api/venues/,2,0,0
+1796219801565,2,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-49,,true,,153,128,50,50,http://127.0.0.1:8000/api/venues,2,0,0
+1796219801567,1349,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-49,text,true,,3311,129,50,50,http://127.0.0.1:8000/api/venues/,1349,0,0
+1796219797593,6587,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-6,text,true,,3464,257,50,50,http://127.0.0.1:8000/api/venues/,3,0,0
+1796219797593,3,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-6,,true,,153,128,50,50,http://127.0.0.1:8000/api/venues,3,0,0
+1796219797596,6584,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-6,text,true,,3311,129,50,50,http://127.0.0.1:8000/api/venues/,6584,0,0
+1796219797632,6549,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-27,text,true,,3464,257,50,50,http://127.0.0.1:8000/api/venues/,1,0,0
+1796219797632,1,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-27,,true,,153,128,50,50,http://127.0.0.1:8000/api/venues,1,0,0
+1796219797633,6548,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-27,text,true,,3311,129,50,50,http://127.0.0.1:8000/api/venues/,6548,0,0
+1796219797638,6545,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-9,text,true,,3464,257,50,50,http://127.0.0.1:8000/api/venues/,1,0,0
+1796219797638,1,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-9,,true,,153,128,50,50,http://127.0.0.1:8000/api/venues,1,0,0
+1796219797639,6544,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-9,text,true,,3311,129,50,50,http://127.0.0.1:8000/api/venues/,6544,0,0
+1796219797639,6548,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-36,text,true,,3464,257,50,50,http://127.0.0.1:8000/api/venues/,2,0,0
+1796219797639,2,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-36,,true,,153,128,50,50,http://127.0.0.1:8000/api/venues,2,0,0
+1796219797641,6546,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-36,text,true,,3311,129,50,50,http://127.0.0.1:8000/api/venues/,6546,0,0
+1796219797641,6548,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-8,text,true,,3464,257,50,50,http://127.0.0.1:8000/api/venues/,1,0,0
+1796219797641,1,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-8,,true,,153,128,50,50,http://127.0.0.1:8000/api/venues,1,0,0
+1796219797642,6547,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-8,text,true,,3311,129,50,50,http://127.0.0.1:8000/api/venues/,6547,0,0
+1796219798893,5298,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-34,text,true,,3464,257,50,50,http://127.0.0.1:8000/api/venues/,2,0,0
+1796219798893,2,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-34,,true,,153,128,50,50,http://127.0.0.1:8000/api/venues,2,0,0
+1796219798895,5296,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-34,text,true,,3311,129,50,50,http://127.0.0.1:8000/api/venues/,5296,0,0
+1796219797656,6536,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-33,text,true,,3464,257,50,50,http://127.0.0.1:8000/api/venues/,1,0,0
+1796219797656,1,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-33,,true,,153,128,50,50,http://127.0.0.1:8000/api/venues,1,0,0
+1796219797657,6535,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-33,text,true,,3311,129,50,50,http://127.0.0.1:8000/api/venues/,6535,0,0
+1796219798896,5298,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-1,text,true,,3464,257,50,50,http://127.0.0.1:8000/api/venues/,2,0,0
+1796219798896,2,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-1,,true,,153,128,50,50,http://127.0.0.1:8000/api/venues,2,0,0
+1796219798898,5296,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-1,text,true,,3311,129,50,50,http://127.0.0.1:8000/api/venues/,5296,0,0
+1796219798874,5322,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-37,text,true,,3464,257,50,50,http://127.0.0.1:8000/api/venues/,1,0,0
+1796219798874,1,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-37,,true,,153,128,50,50,http://127.0.0.1:8000/api/venues,1,0,0
+1796219798875,5321,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-37,text,true,,3311,129,50,50,http://127.0.0.1:8000/api/venues/,5321,0,0
+1796219798894,5305,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-35,text,true,,3464,257,50,50,http://127.0.0.1:8000/api/venues/,2,0,0
+1796219798894,2,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-35,,true,,153,128,50,50,http://127.0.0.1:8000/api/venues,2,0,0
+1796219798896,5303,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-35,text,true,,3311,129,50,50,http://127.0.0.1:8000/api/venues/,5303,0,0
+1796219798875,5325,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-16,text,true,,3464,257,50,50,http://127.0.0.1:8000/api/venues/,1,0,0
+1796219798875,1,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-16,,true,,153,128,50,50,http://127.0.0.1:8000/api/venues,1,0,0
+1796219798876,5324,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-16,text,true,,3311,129,50,50,http://127.0.0.1:8000/api/venues/,5324,0,0
+1796219798895,5307,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-12,text,true,,3464,257,50,50,http://127.0.0.1:8000/api/venues/,2,0,0
+1796219798895,2,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-12,,true,,153,128,50,50,http://127.0.0.1:8000/api/venues,2,0,0
+1796219798897,5305,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-12,text,true,,3311,129,50,50,http://127.0.0.1:8000/api/venues/,5305,0,0
+1796219798915,6582,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-2,text,true,,3464,257,50,50,http://127.0.0.1:8000/api/venues/,1,0,0
+1796219798915,1,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-2,,true,,153,128,50,50,http://127.0.0.1:8000/api/venues,1,0,0
+1796219798916,6581,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-2,text,true,,3311,129,50,50,http://127.0.0.1:8000/api/venues/,6581,0,0
+1796219798909,6589,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-10,text,true,,3464,257,50,50,http://127.0.0.1:8000/api/venues/,1,0,0
+1796219798909,1,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-10,,true,,153,128,50,50,http://127.0.0.1:8000/api/venues,1,0,0
+1796219798911,6587,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-10,text,true,,3311,129,50,50,http://127.0.0.1:8000/api/venues/,6587,0,0
+1796219798910,6596,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-11,text,true,,3464,257,50,50,http://127.0.0.1:8000/api/venues/,1,0,0
+1796219798910,1,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-11,,true,,153,128,50,50,http://127.0.0.1:8000/api/venues,1,0,0
+1796219798911,6595,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-11,text,true,,3311,129,50,50,http://127.0.0.1:8000/api/venues/,6595,0,0
+1796219798974,6541,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-13,text,true,,3464,257,50,50,http://127.0.0.1:8000/api/venues/,1,0,0
+1796219798974,1,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-13,,true,,153,128,50,50,http://127.0.0.1:8000/api/venues,1,0,0
+1796219798975,6540,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-13,text,true,,3311,129,50,50,http://127.0.0.1:8000/api/venues/,6540,0,0
+1796219800251,5265,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-43,text,true,,3464,257,50,50,http://127.0.0.1:8000/api/venues/,2,0,0
+1796219800251,2,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-43,,true,,153,128,50,50,http://127.0.0.1:8000/api/venues,2,0,0
+1796219800253,5263,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-43,text,true,,3311,129,50,50,http://127.0.0.1:8000/api/venues/,5263,0,0
+1796219800224,5295,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-18,text,true,,3464,257,50,50,http://127.0.0.1:8000/api/venues/,2,0,0
+1796219800224,2,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-18,,true,,153,128,50,50,http://127.0.0.1:8000/api/venues,2,0,0
+1796219800226,5293,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-18,text,true,,3311,129,50,50,http://127.0.0.1:8000/api/venues/,5293,0,0
+1796219800221,5299,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-41,text,true,,3464,257,50,50,http://127.0.0.1:8000/api/venues/,1,0,0
+1796219800221,1,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-41,,true,,153,128,50,50,http://127.0.0.1:8000/api/venues,1,0,0
+1796219800222,5298,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-41,text,true,,3311,129,50,50,http://127.0.0.1:8000/api/venues/,5297,0,0
+1796219800197,5326,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-42,text,true,,3464,257,50,50,http://127.0.0.1:8000/api/venues/,2,0,0
+1796219800197,2,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-42,,true,,153,128,50,50,http://127.0.0.1:8000/api/venues,2,0,0
+1796219800199,5324,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-42,text,true,,3311,129,50,50,http://127.0.0.1:8000/api/venues/,5324,0,0
+1796219800252,5273,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-46,text,true,,3464,257,50,50,http://127.0.0.1:8000/api/venues/,1,0,0
+1796219800252,1,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-46,,true,,153,128,50,50,http://127.0.0.1:8000/api/venues,1,0,0
+1796219800254,5271,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-46,text,true,,3311,129,50,50,http://127.0.0.1:8000/api/venues/,5271,0,0
+1796219798916,6611,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-38,text,true,,3464,257,50,50,http://127.0.0.1:8000/api/venues/,1,0,0
+1796219798916,1,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-38,,true,,153,128,50,50,http://127.0.0.1:8000/api/venues,1,0,0
+1796219798917,6610,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-38,text,true,,3311,129,50,50,http://127.0.0.1:8000/api/venues/,6610,0,0
+1796219800226,5302,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-40,text,true,,3464,257,50,50,http://127.0.0.1:8000/api/venues/,2,0,0
+1796219800226,2,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-40,,true,,153,128,50,50,http://127.0.0.1:8000/api/venues,2,0,0
+1796219800228,5300,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-40,text,true,,3311,129,50,50,http://127.0.0.1:8000/api/venues/,5300,0,0
+1796219800277,5255,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-19,text,true,,3464,257,50,50,http://127.0.0.1:8000/api/venues/,1,0,0
+1796219800277,1,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-19,,true,,153,128,50,50,http://127.0.0.1:8000/api/venues,1,0,0
+1796219800278,5254,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-19,text,true,,3311,129,50,50,http://127.0.0.1:8000/api/venues/,5254,0,0
+1796219800276,5257,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-20,text,true,,3464,257,50,50,http://127.0.0.1:8000/api/venues/,1,0,0
+1796219800276,1,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-20,,true,,153,128,50,50,http://127.0.0.1:8000/api/venues,1,0,0
+1796219800277,5256,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-20,text,true,,3311,129,50,50,http://127.0.0.1:8000/api/venues/,5256,0,0
+1796219800195,6598,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-39,text,true,,3464,257,50,50,http://127.0.0.1:8000/api/venues/,3,0,0
+1796219800195,3,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-39,,true,,153,128,50,50,http://127.0.0.1:8000/api/venues,3,0,0
+1796219800198,6595,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-39,text,true,,3311,129,50,50,http://127.0.0.1:8000/api/venues/,6595,0,0
+1796219800222,6573,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-17,text,true,,3464,257,50,50,http://127.0.0.1:8000/api/venues/,2,0,0
+1796219800222,2,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-17,,true,,153,128,50,50,http://127.0.0.1:8000/api/venues,2,0,0
+1796219800224,6571,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-17,text,true,,3311,129,50,50,http://127.0.0.1:8000/api/venues/,6571,0,0
+1796219801564,5239,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-50,text,true,,3464,257,50,50,http://127.0.0.1:8000/api/venues/,2,0,0
+1796219801564,2,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-50,,true,,153,128,50,50,http://127.0.0.1:8000/api/venues,2,0,0
+1796219801566,5237,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-50,text,true,,3311,129,50,50,http://127.0.0.1:8000/api/venues/,5237,0,0
+1796219801571,5233,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-28,text,true,,3464,257,50,50,http://127.0.0.1:8000/api/venues/,1,0,0
+1796219801571,1,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-28,,true,,153,128,50,50,http://127.0.0.1:8000/api/venues,1,0,0
+1796219801572,5232,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-28,text,true,,3311,129,50,50,http://127.0.0.1:8000/api/venues/,5232,0,0
+1796219801552,5255,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-48,text,true,,3464,257,50,50,http://127.0.0.1:8000/api/venues/,2,0,0
+1796219801552,2,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-48,,true,,153,128,50,50,http://127.0.0.1:8000/api/venues,2,0,0
+1796219801554,5253,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-48,text,true,,3311,129,50,50,http://127.0.0.1:8000/api/venues/,5253,0,0
+1796219800309,6514,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-45,text,true,,3464,257,50,50,http://127.0.0.1:8000/api/venues/,0,0,0
+1796219800309,0,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-45,,true,,153,128,50,50,http://127.0.0.1:8000/api/venues,0,0,0
+1796219800309,6514,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-45,text,true,,3311,129,50,50,http://127.0.0.1:8000/api/venues/,6514,0,0
+1796219797608,9216,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-32,text,true,,3464,257,50,50,http://127.0.0.1:8000/api/venues/,1,0,0
+1796219797608,1,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-32,,true,,153,128,50,50,http://127.0.0.1:8000/api/venues,1,0,0
+1796219797609,9215,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-32,text,true,,3311,129,50,50,http://127.0.0.1:8000/api/venues/,9215,0,0
+1796219801551,5275,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-24,text,true,,3464,257,50,50,http://127.0.0.1:8000/api/venues/,2,0,0
+1796219801551,2,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-24,,true,,153,128,50,50,http://127.0.0.1:8000/api/venues,2,0,0
+1796219801553,5273,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-24,text,true,,3311,129,50,50,http://127.0.0.1:8000/api/venues/,5273,0,0
+1796219801567,5260,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-44,text,true,,3464,257,50,50,http://127.0.0.1:8000/api/venues/,2,0,0
+1796219801567,2,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-44,,true,,153,128,50,50,http://127.0.0.1:8000/api/venues,2,0,0
+1796219801569,5258,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-44,text,true,,3311,129,50,50,http://127.0.0.1:8000/api/venues/,5258,0,0
+1796219801551,5278,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-47,text,true,,3464,257,50,50,http://127.0.0.1:8000/api/venues/,2,0,0
+1796219801551,2,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-47,,true,,153,128,50,50,http://127.0.0.1:8000/api/venues,2,0,0
+1796219801553,5276,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-47,text,true,,3311,129,50,50,http://127.0.0.1:8000/api/venues/,5276,0,0
+1796219801577,5255,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-14,text,true,,3464,257,50,50,http://127.0.0.1:8000/api/venues/,1,0,0
+1796219801577,1,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-14,,true,,153,128,50,50,http://127.0.0.1:8000/api/venues,1,0,0
+1796219801579,5253,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-14,text,true,,3311,129,50,50,http://127.0.0.1:8000/api/venues/,5253,0,0
+1796219801582,6483,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-22,text,true,,3464,257,50,50,http://127.0.0.1:8000/api/venues/,2,0,0
+1796219801582,2,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-22,,true,,153,128,50,50,http://127.0.0.1:8000/api/venues,2,0,0
+1796219801584,6481,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-22,text,true,,3311,129,50,50,http://127.0.0.1:8000/api/venues/,6481,0,0
+1796219801583,6482,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-25,text,true,,3464,257,50,50,http://127.0.0.1:8000/api/venues/,2,0,0
+1796219801583,2,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-25,,true,,153,128,50,50,http://127.0.0.1:8000/api/venues,2,0,0
+1796219801585,6480,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-25,text,true,,3311,129,50,50,http://127.0.0.1:8000/api/venues/,6480,0,0
+1796219802873,5194,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-23,text,true,,3464,257,50,50,http://127.0.0.1:8000/api/venues/,1,0,0
+1796219802873,1,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-23,,true,,153,128,50,50,http://127.0.0.1:8000/api/venues,1,0,0
+1796219802874,5193,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-23,text,true,,3311,129,50,50,http://127.0.0.1:8000/api/venues/,5193,0,0
+1796219801908,6176,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-3,text,true,,3464,257,50,50,http://127.0.0.1:8000/api/venues/,1,0,0
+1796219801908,1,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-3,,true,,153,128,50,50,http://127.0.0.1:8000/api/venues,1,0,0
+1796219801909,6175,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-3,text,true,,3311,129,50,50,http://127.0.0.1:8000/api/venues/,6175,0,0
+1796219802873,5211,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-21,text,true,,3464,257,50,50,http://127.0.0.1:8000/api/venues/,2,0,0
+1796219802873,2,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-21,,true,,153,128,50,50,http://127.0.0.1:8000/api/venues,2,0,0
+1796219802875,5209,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-21,text,true,,3311,129,50,50,http://127.0.0.1:8000/api/venues/,5209,0,0
+1796219802880,5235,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-7,text,true,,3464,257,50,50,http://127.0.0.1:8000/api/venues/,3,0,0
+1796219802880,3,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-7,,true,,153,128,50,50,http://127.0.0.1:8000/api/venues,3,0,0
+1796219802884,5231,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-7,text,true,,3311,129,50,50,http://127.0.0.1:8000/api/venues/,5231,0,0
+1796219802879,5236,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-29,text,true,,3464,257,50,50,http://127.0.0.1:8000/api/venues/,2,0,0
+1796219802879,2,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-29,,true,,153,128,50,50,http://127.0.0.1:8000/api/venues,2,0,0
+1796219802881,5234,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-29,text,true,,3311,129,50,50,http://127.0.0.1:8000/api/venues/,5234,0,0
+1796219802874,5244,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-15,text,true,,3464,257,50,50,http://127.0.0.1:8000/api/venues/,2,0,0
+1796219802874,2,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-15,,true,,153,128,50,50,http://127.0.0.1:8000/api/venues,2,0,0
+1796219802876,5242,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-15,text,true,,3311,129,50,50,http://127.0.0.1:8000/api/venues/,5242,0,0
+1796219802878,5258,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-5,text,true,,3464,257,50,50,http://127.0.0.1:8000/api/venues/,3,0,0
+1796219802878,3,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-5,,true,,153,128,50,50,http://127.0.0.1:8000/api/venues,3,0,0
+1796219802882,5254,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-5,text,true,,3311,129,50,50,http://127.0.0.1:8000/api/venues/,5254,0,0
+1796219802883,5255,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-4,text,true,,3464,257,50,50,http://127.0.0.1:8000/api/venues/,1,0,0
+1796219802883,1,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-4,,true,,153,128,50,50,http://127.0.0.1:8000/api/venues,1,0,0
+1796219802884,5254,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-4,text,true,,3311,129,50,50,http://127.0.0.1:8000/api/venues/,5254,0,0
+1796219802910,5229,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-26,text,true,,3464,257,50,50,http://127.0.0.1:8000/api/venues/,2,0,0
+1796219802910,2,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-26,,true,,153,128,50,50,http://127.0.0.1:8000/api/venues,2,0,0
+1796219802912,5227,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-26,text,true,,3311,129,50,50,http://127.0.0.1:8000/api/venues/,5227,0,0
+1796219802915,6432,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-49,text,true,,3464,257,50,50,http://127.0.0.1:8000/api/venues/,1,0,0
+1796219802915,1,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-49,,true,,153,128,50,50,http://127.0.0.1:8000/api/venues,1,0,0
+1796219802916,6431,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-49,text,true,,3311,129,50,50,http://127.0.0.1:8000/api/venues/,6431,0,0
+1796219802910,6440,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-31,text,true,,3464,257,50,50,http://127.0.0.1:8000/api/venues/,1,0,0
+1796219802910,1,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-31,,true,,153,128,50,50,http://127.0.0.1:8000/api/venues,1,0,0
+1796219802911,6439,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-31,text,true,,3311,129,50,50,http://127.0.0.1:8000/api/venues/,6438,0,0
+1796219802914,6438,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-30,text,true,,3464,257,50,50,http://127.0.0.1:8000/api/venues/,2,0,0
+1796219802914,2,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-30,,true,,153,128,50,50,http://127.0.0.1:8000/api/venues,2,0,0
+1796219802916,6436,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-30,text,true,,3311,129,50,50,http://127.0.0.1:8000/api/venues/,6436,0,0
+1796219804179,5179,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-6,text,true,,3464,257,50,50,http://127.0.0.1:8000/api/venues/,2,0,0
+1796219804179,2,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-6,,true,,153,128,50,50,http://127.0.0.1:8000/api/venues,2,0,0
+1796219804181,5177,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-6,text,true,,3311,129,50,50,http://127.0.0.1:8000/api/venues/,5177,0,0
+1796219804191,5189,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-34,text,true,,3464,257,50,50,http://127.0.0.1:8000/api/venues/,1,0,0
+1796219804191,1,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-34,,true,,153,128,50,50,http://127.0.0.1:8000/api/venues,1,0,0
+1796219804192,5188,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-34,text,true,,3311,129,50,50,http://127.0.0.1:8000/api/venues/,5188,0,0
+1796219804182,5203,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-9,text,true,,3464,257,50,50,http://127.0.0.1:8000/api/venues/,3,0,0
+1796219804182,3,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-9,,true,,153,128,50,50,http://127.0.0.1:8000/api/venues,3,0,0
+1796219804185,5200,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-9,text,true,,3311,129,50,50,http://127.0.0.1:8000/api/venues/,5200,0,0
+1796219804180,5209,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-27,text,true,,3464,257,50,50,http://127.0.0.1:8000/api/venues/,1,0,0
+1796219804180,1,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-27,,true,,153,128,50,50,http://127.0.0.1:8000/api/venues,1,0,0
+1796219804181,5208,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-27,text,true,,3311,129,50,50,http://127.0.0.1:8000/api/venues/,5208,0,0
+1796219804186,5218,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-36,text,true,,3464,257,50,50,http://127.0.0.1:8000/api/venues/,1,0,0
+1796219804186,1,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-36,,true,,153,128,50,50,http://127.0.0.1:8000/api/venues,1,0,0
+1796219804187,5217,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-36,text,true,,3311,129,50,50,http://127.0.0.1:8000/api/venues/,5217,0,0
+1796219804189,5216,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-8,text,true,,3464,257,50,50,http://127.0.0.1:8000/api/venues/,2,0,0
+1796219804189,2,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-8,,true,,153,128,50,50,http://127.0.0.1:8000/api/venues,2,0,0
+1796219804191,5214,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-8,text,true,,3311,129,50,50,http://127.0.0.1:8000/api/venues/,5214,0,0
+1796219804191,5301,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-33,text,true,,3464,257,50,50,http://127.0.0.1:8000/api/venues/,2,0,0
+1796219804191,2,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-33,,true,,153,128,50,50,http://127.0.0.1:8000/api/venues,2,0,0
+1796219804193,5299,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-33,text,true,,3311,129,50,50,http://127.0.0.1:8000/api/venues/,5299,0,0
+1796219804195,5298,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-37,text,true,,3464,257,50,50,http://127.0.0.1:8000/api/venues/,2,0,0
+1796219804195,2,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-37,,true,,153,128,50,50,http://127.0.0.1:8000/api/venues,2,0,0
+1796219804197,5296,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-37,text,true,,3311,129,50,50,http://127.0.0.1:8000/api/venues/,5296,0,0
+1796219804193,6437,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-1,text,true,,3464,257,50,50,http://127.0.0.1:8000/api/venues/,2,0,0
+1796219804193,2,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-1,,true,,153,128,50,50,http://127.0.0.1:8000/api/venues,2,0,0
+1796219804195,6435,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-1,text,true,,3311,129,50,50,http://127.0.0.1:8000/api/venues/,6435,0,0
+1796219804198,6433,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-35,text,true,,3464,257,50,50,http://127.0.0.1:8000/api/venues/,1,0,0
+1796219804198,1,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-35,,true,,153,128,50,50,http://127.0.0.1:8000/api/venues,1,0,0
+1796219804199,6432,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-35,text,true,,3311,129,50,50,http://127.0.0.1:8000/api/venues/,6432,0,0
+1796219804200,6438,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-16,text,true,,3464,257,49,49,http://127.0.0.1:8000/api/venues/,2,0,0
+1796219804200,2,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-16,,true,,153,128,49,49,http://127.0.0.1:8000/api/venues,2,0,0
+1796219804202,6436,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-16,text,true,,3311,129,49,49,http://127.0.0.1:8000/api/venues/,6436,0,0
+1796219804201,6438,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-12,text,true,,3464,257,49,49,http://127.0.0.1:8000/api/venues/,2,0,0
+1796219804201,2,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-12,,true,,153,128,49,49,http://127.0.0.1:8000/api/venues,2,0,0
+1796219804203,6436,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-12,text,true,,3311,129,49,49,http://127.0.0.1:8000/api/venues/,6436,0,0
+1796219805515,5126,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-43,text,true,,3464,257,49,49,http://127.0.0.1:8000/api/venues/,2,0,0
+1796219805515,2,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-43,,true,,153,128,49,49,http://127.0.0.1:8000/api/venues,2,0,0
+1796219805517,5124,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-43,text,true,,3311,129,49,49,http://127.0.0.1:8000/api/venues/,5124,0,0
+1796219805497,5146,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-2,text,true,,3464,257,49,49,http://127.0.0.1:8000/api/venues/,1,0,0
+1796219805497,1,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-2,,true,,153,128,49,49,http://127.0.0.1:8000/api/venues,1,0,0
+1796219805498,5145,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-2,text,true,,3311,129,49,49,http://127.0.0.1:8000/api/venues/,5145,0,0
+1796219805505,5146,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-11,text,true,,3464,257,48,48,http://127.0.0.1:8000/api/venues/,1,0,0
+1796219805505,1,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-11,,true,,153,128,48,48,http://127.0.0.1:8000/api/venues,1,0,0
+1796219805506,5145,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-11,text,true,,3311,129,48,48,http://127.0.0.1:8000/api/venues/,5145,0,0
+1796219805515,5176,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-13,text,true,,3464,257,48,48,http://127.0.0.1:8000/api/venues/,1,0,0
+1796219805515,1,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-13,,true,,153,128,48,48,http://127.0.0.1:8000/api/venues,1,0,0
+1796219805516,5175,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-13,text,true,,3311,129,48,48,http://127.0.0.1:8000/api/venues/,5175,0,0
+1796219805497,5195,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-10,text,true,,3464,257,48,48,http://127.0.0.1:8000/api/venues/,2,0,0
+1796219805497,2,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-10,,true,,153,128,48,48,http://127.0.0.1:8000/api/venues,2,0,0
+1796219805499,5193,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-10,text,true,,3311,129,48,48,http://127.0.0.1:8000/api/venues/,5193,0,0
+1796219805518,5198,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-18,text,true,,3464,257,48,48,http://127.0.0.1:8000/api/venues/,1,0,0
+1796219805518,1,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-18,,true,,153,128,48,48,http://127.0.0.1:8000/api/venues,1,0,0
+1796219805519,5197,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-18,text,true,,3311,129,48,48,http://127.0.0.1:8000/api/venues/,5197,0,0
+1796219805519,5199,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-41,text,true,,3464,257,48,48,http://127.0.0.1:8000/api/venues/,1,0,0
+1796219805519,1,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-41,,true,,153,128,48,48,http://127.0.0.1:8000/api/venues,1,0,0
+1796219805520,5198,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-41,text,true,,3311,129,48,48,http://127.0.0.1:8000/api/venues/,5198,0,0
+1796219805522,5301,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-42,text,true,,3464,257,48,48,http://127.0.0.1:8000/api/venues/,2,0,0
+1796219805522,2,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-42,,true,,153,128,48,48,http://127.0.0.1:8000/api/venues,2,0,0
+1796219805524,5299,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-42,text,true,,3311,129,48,48,http://127.0.0.1:8000/api/venues/,5299,0,0
+1796219805526,6383,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-38,text,true,,3464,257,48,48,http://127.0.0.1:8000/api/venues/,2,0,0
+1796219805526,2,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-38,,true,,153,128,48,48,http://127.0.0.1:8000/api/venues,2,0,0
+1796219805528,6381,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-38,text,true,,3311,129,48,48,http://127.0.0.1:8000/api/venues/,6381,0,0
+1796219805524,6385,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-46,text,true,,3464,257,48,48,http://127.0.0.1:8000/api/venues/,2,0,0
+1796219805524,2,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-46,,true,,153,128,48,48,http://127.0.0.1:8000/api/venues,2,0,0
+1796219805526,6383,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-46,text,true,,3311,129,48,48,http://127.0.0.1:8000/api/venues/,6383,0,0
+1796219805527,6383,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-40,text,true,,3464,257,48,48,http://127.0.0.1:8000/api/venues/,2,0,0
+1796219805527,2,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-40,,true,,153,128,48,48,http://127.0.0.1:8000/api/venues,2,0,0
+1796219805529,6381,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-40,text,true,,3311,129,48,48,http://127.0.0.1:8000/api/venues/,6381,0,0
+1796219805532,6404,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-20,text,true,,3464,257,48,48,http://127.0.0.1:8000/api/venues/,1,0,0
+1796219805532,1,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-20,,true,,153,128,48,48,http://127.0.0.1:8000/api/venues,1,0,0
+1796219805533,6403,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-20,text,true,,3311,129,48,48,http://127.0.0.1:8000/api/venues/,6403,0,0
+1796219805531,6406,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-19,text,true,,3464,257,48,48,http://127.0.0.1:8000/api/venues/,2,0,0
+1796219805531,2,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-19,,true,,153,128,48,48,http://127.0.0.1:8000/api/venues,2,0,0
+1796219805533,6404,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-19,text,true,,3311,129,48,48,http://127.0.0.1:8000/api/venues/,6404,0,0
+1796219806794,5153,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-17,text,true,,3464,257,48,48,http://127.0.0.1:8000/api/venues/,1,0,0
+1796219806794,1,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-17,,true,,153,128,48,48,http://127.0.0.1:8000/api/venues,1,0,0
+1796219806795,5152,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-17,text,true,,3311,129,48,48,http://127.0.0.1:8000/api/venues/,5152,0,0
+1796219806802,5146,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-50,text,true,,3464,257,48,48,http://127.0.0.1:8000/api/venues/,3,0,0
+1796219806802,3,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-50,,true,,153,128,48,48,http://127.0.0.1:8000/api/venues,3,0,0
+1796219806805,5143,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-50,text,true,,3311,129,48,48,http://127.0.0.1:8000/api/venues/,5143,0,0
+1796219806792,5159,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-39,text,true,,3464,257,48,48,http://127.0.0.1:8000/api/venues/,1,0,0
+1796219806792,1,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-39,,true,,153,128,48,48,http://127.0.0.1:8000/api/venues,1,0,0
+1796219806793,5158,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-39,text,true,,3311,129,48,48,http://127.0.0.1:8000/api/venues/,5158,0,0
+1796219806803,5149,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-28,text,true,,3464,257,48,48,http://127.0.0.1:8000/api/venues/,2,0,0
+1796219806803,2,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-28,,true,,153,128,48,48,http://127.0.0.1:8000/api/venues,2,0,0
+1796219806805,5147,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-28,text,true,,3311,129,48,48,http://127.0.0.1:8000/api/venues/,5147,0,0
+1796219806822,5203,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-45,text,true,,3464,257,48,48,http://127.0.0.1:8000/api/venues/,1,0,0
+1796219806822,1,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-45,,true,,153,128,48,48,http://127.0.0.1:8000/api/venues,1,0,0
+1796219806823,5202,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-45,text,true,,3311,129,48,48,http://127.0.0.1:8000/api/venues/,5202,0,0
+1796219806806,5221,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-48,text,true,,3464,257,48,48,http://127.0.0.1:8000/api/venues/,1,0,0
+1796219806806,1,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-48,,true,,153,128,48,48,http://127.0.0.1:8000/api/venues,1,0,0
+1796219806807,5220,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-48,text,true,,3311,129,48,48,http://127.0.0.1:8000/api/venues/,5220,0,0
+1796219806823,5206,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-32,text,true,,3464,257,48,48,http://127.0.0.1:8000/api/venues/,1,0,0
+1796219806823,1,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-32,,true,,153,128,48,48,http://127.0.0.1:8000/api/venues,1,0,0
+1796219806824,5205,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-32,text,true,,3311,129,48,48,http://127.0.0.1:8000/api/venues/,5205,0,0
+1796219806826,5206,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-24,text,true,,3464,257,48,48,http://127.0.0.1:8000/api/venues/,1,0,0
+1796219806826,1,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-24,,true,,153,128,48,48,http://127.0.0.1:8000/api/venues,1,0,0
+1796219806827,5205,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-24,text,true,,3311,129,48,48,http://127.0.0.1:8000/api/venues/,5205,0,0
+1796219806826,5292,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-44,text,true,,3464,257,48,48,http://127.0.0.1:8000/api/venues/,3,0,0
+1796219806826,3,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-44,,true,,153,128,48,48,http://127.0.0.1:8000/api/venues,3,0,0
+1796219806829,5289,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-44,text,true,,3311,129,48,48,http://127.0.0.1:8000/api/venues/,5289,0,0
+1796219806829,6433,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-47,text,true,,3464,257,48,48,http://127.0.0.1:8000/api/venues/,2,0,0
+1796219806829,2,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-47,,true,,153,128,48,48,http://127.0.0.1:8000/api/venues,2,0,0
+1796219806832,6430,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-47,text,true,,3311,129,48,48,http://127.0.0.1:8000/api/venues/,6430,0,0
+1796219806831,6432,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-14,text,true,,3464,257,48,48,http://127.0.0.1:8000/api/venues/,2,0,0
+1796219806831,2,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-14,,true,,153,128,48,48,http://127.0.0.1:8000/api/venues,2,0,0
+1796219806834,6429,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-14,text,true,,3311,129,48,48,http://127.0.0.1:8000/api/venues/,6429,0,0
+1796219808068,5196,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-23,text,true,,3464,257,48,48,http://127.0.0.1:8000/api/venues/,1,0,0
+1796219808068,1,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-23,,true,,153,128,48,48,http://127.0.0.1:8000/api/venues,1,0,0
+1796219808069,5195,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-23,text,true,,3311,129,48,48,http://127.0.0.1:8000/api/venues/,5195,0,0
+1796219808085,5181,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-21,text,true,,3464,257,47,47,http://127.0.0.1:8000/api/venues/,2,0,0
+1796219808085,2,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-21,,true,,153,128,47,47,http://127.0.0.1:8000/api/venues,2,0,0
+1796219808087,5179,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-21,text,true,,3311,129,47,47,http://127.0.0.1:8000/api/venues/,5179,0,0
+1796219808065,5202,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-22,text,true,,3464,257,47,47,http://127.0.0.1:8000/api/venues/,1,0,0
+1796219808065,1,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-22,,true,,153,128,47,47,http://127.0.0.1:8000/api/venues,1,0,0
+1796219808066,5201,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-22,text,true,,3311,129,47,47,http://127.0.0.1:8000/api/venues/,5201,0,0
+1796219808116,5157,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-7,text,true,,3464,257,46,46,http://127.0.0.1:8000/api/venues/,1,0,0
+1796219808116,1,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-7,,true,,153,128,46,46,http://127.0.0.1:8000/api/venues,1,0,0
+1796219808117,5156,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-7,text,true,,3311,129,46,46,http://127.0.0.1:8000/api/venues/,5156,0,0
+1796219808116,5157,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-29,text,true,,3464,257,45,45,http://127.0.0.1:8000/api/venues/,1,0,0
+1796219808116,1,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-29,,true,,153,128,45,45,http://127.0.0.1:8000/api/venues,1,0,0
+1796219808117,5156,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-29,text,true,,3311,129,45,45,http://127.0.0.1:8000/api/venues/,5156,0,0
+1796219808085,5189,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-3,text,true,,3464,257,45,45,http://127.0.0.1:8000/api/venues/,1,0,0
+1796219808085,1,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-3,,true,,153,128,45,45,http://127.0.0.1:8000/api/venues,1,0,0
+1796219808086,5188,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-3,text,true,,3311,129,45,45,http://127.0.0.1:8000/api/venues/,5188,0,0
+1796219808065,5211,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-25,text,true,,3464,257,44,44,http://127.0.0.1:8000/api/venues/,2,0,0
+1796219808065,2,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-25,,true,,153,128,44,44,http://127.0.0.1:8000/api/venues,2,0,0
+1796219808067,5209,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-25,text,true,,3311,129,44,44,http://127.0.0.1:8000/api/venues/,5209,0,0
+1796219808119,5205,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-15,text,true,,3464,257,44,44,http://127.0.0.1:8000/api/venues/,0,0,0
+1796219808119,0,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-15,,true,,153,128,44,44,http://127.0.0.1:8000/api/venues,0,0,0
+1796219808119,5205,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-15,text,true,,3311,129,44,44,http://127.0.0.1:8000/api/venues/,5205,0,0
+1796219808138,5197,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-5,text,true,,3464,257,43,43,http://127.0.0.1:8000/api/venues/,3,0,0
+1796219808138,3,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-5,,true,,153,128,43,43,http://127.0.0.1:8000/api/venues,3,0,0
+1796219808141,5194,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-5,text,true,,3311,129,43,43,http://127.0.0.1:8000/api/venues/,5194,0,0
+1796219808139,5197,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-4,text,true,,3464,257,42,42,http://127.0.0.1:8000/api/venues/,3,0,0
+1796219808139,3,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-4,,true,,153,128,42,42,http://127.0.0.1:8000/api/venues,3,0,0
+1796219808142,5194,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-4,text,true,,3311,129,42,42,http://127.0.0.1:8000/api/venues/,5194,0,0
+1796219808141,5206,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-26,text,true,,3464,257,41,41,http://127.0.0.1:8000/api/venues/,2,0,0
+1796219808141,2,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-26,,true,,153,128,41,41,http://127.0.0.1:8000/api/venues,2,0,0
+1796219808143,5204,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-26,text,true,,3311,129,41,41,http://127.0.0.1:8000/api/venues/,5204,0,0
+1796219809351,3997,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-31,text,true,,3464,257,41,41,http://127.0.0.1:8000/api/venues/,6,0,0
+1796219809351,6,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-31,,true,,153,128,41,41,http://127.0.0.1:8000/api/venues,6,0,0
+1796219809357,3991,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-31,text,true,,3311,129,41,41,http://127.0.0.1:8000/api/venues/,3991,0,0
+1796219809349,5182,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-49,text,true,,3464,257,41,41,http://127.0.0.1:8000/api/venues/,6,0,0
+1796219809349,6,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-49,,true,,153,128,41,41,http://127.0.0.1:8000/api/venues,6,0,0
+1796219809356,5175,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-49,text,true,,3311,129,41,41,http://127.0.0.1:8000/api/venues/,5175,0,0
+1796219809391,5141,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-27,text,true,,3464,257,41,41,http://127.0.0.1:8000/api/venues/,4,0,0
+1796219809391,4,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-27,,true,,153,128,41,41,http://127.0.0.1:8000/api/venues,4,0,0
+1796219809395,5137,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-27,text,true,,3311,129,41,41,http://127.0.0.1:8000/api/venues/,5137,0,0
+1796219809354,5196,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-30,text,true,,3464,257,41,41,http://127.0.0.1:8000/api/venues/,6,0,0
+1796219809354,6,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-30,,true,,153,128,41,41,http://127.0.0.1:8000/api/venues,6,0,0
+1796219809360,5190,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-30,text,true,,3311,129,41,41,http://127.0.0.1:8000/api/venues/,5190,0,0
+1796219809494,5057,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-33,text,true,,3464,257,41,41,http://127.0.0.1:8000/api/venues/,1,0,0
+1796219809494,1,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-33,,true,,153,128,41,41,http://127.0.0.1:8000/api/venues,1,0,0
+1796219809495,5056,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-33,text,true,,3311,129,41,41,http://127.0.0.1:8000/api/venues/,5056,0,0
+1796219809359,5199,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-6,text,true,,3464,257,41,41,http://127.0.0.1:8000/api/venues/,6,0,0
+1796219809359,6,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-6,,true,,153,128,41,41,http://127.0.0.1:8000/api/venues,6,0,0
+1796219809366,5192,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-6,text,true,,3311,129,41,41,http://127.0.0.1:8000/api/venues/,5192,0,0
+1796219809387,5171,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-9,text,true,,3464,257,41,41,http://127.0.0.1:8000/api/venues/,5,0,0
+1796219809387,5,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-9,,true,,153,128,41,41,http://127.0.0.1:8000/api/venues,5,0,0
+1796219809392,5166,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-9,text,true,,3311,129,41,41,http://127.0.0.1:8000/api/venues/,5166,0,0
+1796219809405,5154,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-36,text,true,,3464,257,39,39,http://127.0.0.1:8000/api/venues/,2,0,0
+1796219809405,2,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-36,,true,,153,128,39,39,http://127.0.0.1:8000/api/venues,2,0,0
+1796219809407,5152,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-36,text,true,,3311,129,39,39,http://127.0.0.1:8000/api/venues/,5152,0,0
+1796219809406,5164,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-8,text,true,,3464,257,39,39,http://127.0.0.1:8000/api/venues/,1,0,0
+1796219809406,1,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-8,,true,,153,128,39,39,http://127.0.0.1:8000/api/venues,1,0,0
+1796219809407,5163,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-8,text,true,,3311,129,39,39,http://127.0.0.1:8000/api/venues/,5163,0,0
+1796219809494,5077,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-37,text,true,,3464,257,38,38,http://127.0.0.1:8000/api/venues/,1,0,0
+1796219809494,1,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-37,,true,,153,128,38,38,http://127.0.0.1:8000/api/venues,1,0,0
+1796219809495,5076,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-37,text,true,,3311,129,38,38,http://127.0.0.1:8000/api/venues/,5076,0,0
+1796219810633,4057,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-35,text,true,,3464,257,38,38,http://127.0.0.1:8000/api/venues/,4,0,0
+1796219810633,4,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-35,,true,,153,128,38,38,http://127.0.0.1:8000/api/venues,4,0,0
+1796219810637,4053,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-35,text,true,,3311,129,38,38,http://127.0.0.1:8000/api/venues/,4053,0,0
+1796219810643,4052,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-43,text,true,,3464,257,38,38,http://127.0.0.1:8000/api/venues/,0,0,0
+1796219810643,0,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-43,,true,,153,128,38,38,http://127.0.0.1:8000/api/venues,0,0,0
+1796219810643,4052,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-43,text,true,,3311,129,38,38,http://127.0.0.1:8000/api/venues/,4052,0,0
+1796219810640,4064,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-12,text,true,,3464,257,38,38,http://127.0.0.1:8000/api/venues/,2,0,0
+1796219810640,2,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-12,,true,,153,128,38,38,http://127.0.0.1:8000/api/venues,2,0,0
+1796219810642,4062,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-12,text,true,,3311,129,38,38,http://127.0.0.1:8000/api/venues/,4061,0,0
+1796219810640,4069,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-16,text,true,,3464,257,37,37,http://127.0.0.1:8000/api/venues/,1,0,0
+1796219810640,1,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-16,,true,,153,128,37,37,http://127.0.0.1:8000/api/venues,1,0,0
+1796219810641,4068,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-16,text,true,,3311,129,37,37,http://127.0.0.1:8000/api/venues/,4068,0,0
+1796219810652,4075,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-11,text,true,,3464,257,36,36,http://127.0.0.1:8000/api/venues/,1,0,0
+1796219810652,1,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-11,,true,,153,128,36,36,http://127.0.0.1:8000/api/venues,1,0,0
+1796219810653,4074,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-11,text,true,,3311,129,36,36,http://127.0.0.1:8000/api/venues/,4074,0,0
+1796219809382,5615,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-34,text,true,,3464,257,35,35,http://127.0.0.1:8000/api/venues/,7,0,0
+1796219809382,7,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-34,,true,,153,128,35,35,http://127.0.0.1:8000/api/venues,7,0,0
+1796219809389,5608,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-34,text,true,,3311,129,35,35,http://127.0.0.1:8000/api/venues/,5608,0,0
+1796219810692,5110,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-13,text,true,,3464,257,35,35,http://127.0.0.1:8000/api/venues/,2,0,0
+1796219810692,2,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-13,,true,,153,128,35,35,http://127.0.0.1:8000/api/venues,2,0,0
+1796219810694,5108,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-13,text,true,,3311,129,35,35,http://127.0.0.1:8000/api/venues/,5108,0,0
+1796219810693,5136,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-10,text,true,,3464,257,34,34,http://127.0.0.1:8000/api/venues/,2,0,0
+1796219810693,2,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-10,,true,,153,128,34,34,http://127.0.0.1:8000/api/venues,2,0,0
+1796219810695,5134,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-10,text,true,,3311,129,34,34,http://127.0.0.1:8000/api/venues/,5134,0,0
+1796219810718,5126,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-18,text,true,,3464,257,33,33,http://127.0.0.1:8000/api/venues/,2,0,0
+1796219810718,2,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-18,,true,,153,128,33,33,http://127.0.0.1:8000/api/venues,2,0,0
+1796219810721,5123,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-18,text,true,,3311,129,33,33,http://127.0.0.1:8000/api/venues/,5123,0,0
+1796219810719,5130,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-41,text,true,,3464,257,32,32,http://127.0.0.1:8000/api/venues/,3,0,0
+1796219810719,3,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-41,,true,,153,128,32,32,http://127.0.0.1:8000/api/venues,3,0,0
+1796219810722,5127,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-41,text,true,,3311,129,32,32,http://127.0.0.1:8000/api/venues/,5127,0,0
+1796219810825,5033,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-42,text,true,,3464,257,32,32,http://127.0.0.1:8000/api/venues/,2,0,0
+1796219810825,2,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-42,,true,,153,128,32,32,http://127.0.0.1:8000/api/venues,2,0,0
+1796219810827,5031,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-42,text,true,,3311,129,32,32,http://127.0.0.1:8000/api/venues/,5031,0,0
+1796219811910,3954,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-38,text,true,,3464,257,32,32,http://127.0.0.1:8000/api/venues/,2,0,0
+1796219811910,2,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-38,,true,,153,128,32,32,http://127.0.0.1:8000/api/venues,2,0,0
+1796219811912,3952,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-38,text,true,,3311,129,32,32,http://127.0.0.1:8000/api/venues/,3952,0,0
+1796219811911,3962,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-40,text,true,,3464,257,32,32,http://127.0.0.1:8000/api/venues/,3,0,0
+1796219811911,3,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-40,,true,,153,128,32,32,http://127.0.0.1:8000/api/venues,3,0,0
+1796219811914,3959,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-40,text,true,,3311,129,32,32,http://127.0.0.1:8000/api/venues/,3959,0,0
+1796219811936,3937,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-20,text,true,,3464,257,32,32,http://127.0.0.1:8000/api/venues/,2,0,0
+1796219811936,2,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-20,,true,,153,128,32,32,http://127.0.0.1:8000/api/venues,2,0,0
+1796219811938,3935,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-20,text,true,,3311,129,32,32,http://127.0.0.1:8000/api/venues/,3935,0,0
+1796219811911,3964,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-46,text,true,,3464,257,31,31,http://127.0.0.1:8000/api/venues/,2,0,0
+1796219811911,2,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-46,,true,,153,128,31,31,http://127.0.0.1:8000/api/venues,2,0,0
+1796219811913,3962,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-46,text,true,,3311,129,31,31,http://127.0.0.1:8000/api/venues/,3962,0,0
+1796219811937,4036,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-19,text,true,,3464,257,31,31,http://127.0.0.1:8000/api/venues/,2,0,0
+1796219811937,2,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-19,,true,,153,128,31,31,http://127.0.0.1:8000/api/venues,2,0,0
+1796219811939,4034,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-19,text,true,,3311,129,31,31,http://127.0.0.1:8000/api/venues/,4034,0,0
+1796219811949,4043,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-50,text,true,,3464,257,30,30,http://127.0.0.1:8000/api/venues/,1,0,0
+1796219811949,1,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-50,,true,,153,128,30,30,http://127.0.0.1:8000/api/venues,1,0,0
+1796219811950,4042,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-50,text,true,,3311,129,30,30,http://127.0.0.1:8000/api/venues/,4042,0,0
+1796219811948,4044,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-17,text,true,,3464,257,30,30,http://127.0.0.1:8000/api/venues/,1,0,0
+1796219811948,1,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-17,,true,,153,128,30,30,http://127.0.0.1:8000/api/venues,1,0,0
+1796219811949,4043,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-17,text,true,,3311,129,30,30,http://127.0.0.1:8000/api/venues/,4043,0,0
+1796219811951,4062,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-39,text,true,,3464,257,29,29,http://127.0.0.1:8000/api/venues/,2,0,0
+1796219811951,2,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-39,,true,,153,128,29,29,http://127.0.0.1:8000/api/venues,2,0,0
+1796219811953,4060,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-39,text,true,,3311,129,29,29,http://127.0.0.1:8000/api/venues/,4060,0,0
+1796219811952,4090,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-28,text,true,,3464,257,29,29,http://127.0.0.1:8000/api/venues/,2,0,0
+1796219811952,2,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-28,,true,,153,128,29,29,http://127.0.0.1:8000/api/venues,2,0,0
+1796219811954,4088,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-28,text,true,,3311,129,29,29,http://127.0.0.1:8000/api/venues/,4088,0,0
+1796219812027,4267,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-48,text,true,,3464,257,29,29,http://127.0.0.1:8000/api/venues/,3,0,0
+1796219812027,3,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-48,,true,,153,128,29,29,http://127.0.0.1:8000/api/venues,3,0,0
+1796219812030,4264,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-48,text,true,,3311,129,29,29,http://127.0.0.1:8000/api/venues/,4264,0,0
+1796219812025,5042,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-45,text,true,,3464,257,29,29,http://127.0.0.1:8000/api/venues/,3,0,0
+1796219812025,3,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-45,,true,,153,128,29,29,http://127.0.0.1:8000/api/venues,3,0,0
+1796219812028,5039,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-45,text,true,,3311,129,29,29,http://127.0.0.1:8000/api/venues/,5039,0,0
+1796219812029,5038,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-32,text,true,,3464,257,29,29,http://127.0.0.1:8000/api/venues/,3,0,0
+1796219812029,3,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-32,,true,,153,128,29,29,http://127.0.0.1:8000/api/venues,3,0,0
+1796219812032,5035,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-32,text,true,,3311,129,29,29,http://127.0.0.1:8000/api/venues/,5035,0,0
+1796219812033,5172,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-24,text,true,,3464,257,29,29,http://127.0.0.1:8000/api/venues/,1,0,0
+1796219812033,1,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-24,,true,,153,128,29,29,http://127.0.0.1:8000/api/venues,1,0,0
+1796219812034,5171,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-24,text,true,,3311,129,29,29,http://127.0.0.1:8000/api/venues/,5171,0,0
+1796219813273,4005,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-29,text,true,,3464,257,28,28,http://127.0.0.1:8000/api/venues/,1,0,0
+1796219813273,1,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-29,,true,,153,128,28,28,http://127.0.0.1:8000/api/venues,1,0,0
+1796219813274,4004,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-29,text,true,,3311,129,28,28,http://127.0.0.1:8000/api/venues/,4004,0,0
+1796219812119,5159,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-44,text,true,,3464,257,28,28,http://127.0.0.1:8000/api/venues/,3,0,0
+1796219812119,3,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-44,,true,,153,128,28,28,http://127.0.0.1:8000/api/venues,3,0,0
+1796219812122,5156,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-44,text,true,,3311,129,28,28,http://127.0.0.1:8000/api/venues/,5156,0,0
+1796219813262,4017,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-47,text,true,,3464,257,27,27,http://127.0.0.1:8000/api/venues/,2,0,0
+1796219813262,2,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-47,,true,,153,128,27,27,http://127.0.0.1:8000/api/venues,2,0,0
+1796219813265,4014,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-47,text,true,,3311,129,27,27,http://127.0.0.1:8000/api/venues/,4014,0,0
+1796219813265,4016,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-21,text,true,,3464,257,27,27,http://127.0.0.1:8000/api/venues/,2,0,0
+1796219813265,2,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-21,,true,,153,128,27,27,http://127.0.0.1:8000/api/venues,2,0,0
+1796219813268,4013,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-21,text,true,,3311,129,27,27,http://127.0.0.1:8000/api/venues/,4013,0,0
+1796219813276,4006,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-25,text,true,,3464,257,26,26,http://127.0.0.1:8000/api/venues/,0,0,0
+1796219813276,0,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-25,,true,,153,128,26,26,http://127.0.0.1:8000/api/venues,0,0,0
+1796219813276,4006,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-25,text,true,,3311,129,26,26,http://127.0.0.1:8000/api/venues/,4006,0,0
+1796219813264,4018,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-23,text,true,,3464,257,25,25,http://127.0.0.1:8000/api/venues/,3,0,0
+1796219813264,3,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-23,,true,,153,128,25,25,http://127.0.0.1:8000/api/venues,3,0,0
+1796219813267,4015,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-23,text,true,,3311,129,25,25,http://127.0.0.1:8000/api/venues/,4015,0,0
+1796219813348,3939,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-31,text,true,,3464,257,24,24,http://127.0.0.1:8000/api/venues/,1,0,0
+1796219813348,1,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-31,,true,,153,128,24,24,http://127.0.0.1:8000/api/venues,1,0,0
+1796219813349,3938,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-31,text,true,,3311,129,24,24,http://127.0.0.1:8000/api/venues/,3938,0,0
+1796219813347,3945,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-26,text,true,,3464,257,23,23,http://127.0.0.1:8000/api/venues/,1,0,0
+1796219813347,1,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-26,,true,,153,128,23,23,http://127.0.0.1:8000/api/venues,1,0,0
+1796219813348,3944,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-26,text,true,,3311,129,23,23,http://127.0.0.1:8000/api/venues/,3944,0,0
+1796219814531,2762,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-49,text,true,,3464,257,22,22,http://127.0.0.1:8000/api/venues/,1,0,0
+1796219814531,1,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-49,,true,,153,128,22,22,http://127.0.0.1:8000/api/venues,1,0,0
+1796219814532,2761,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-49,text,true,,3311,129,22,22,http://127.0.0.1:8000/api/venues/,2761,0,0
+1796219814531,2770,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-27,text,true,,3464,257,21,21,http://127.0.0.1:8000/api/venues/,1,0,0
+1796219814531,1,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-27,,true,,153,128,21,21,http://127.0.0.1:8000/api/venues,1,0,0
+1796219814532,2769,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-27,text,true,,3311,129,21,21,http://127.0.0.1:8000/api/venues/,2769,0,0
+1796219814549,2881,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-30,text,true,,3464,257,20,20,http://127.0.0.1:8000/api/venues/,1,0,0
+1796219814549,1,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-30,,true,,153,128,20,20,http://127.0.0.1:8000/api/venues,1,0,0
+1796219814550,2880,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-30,text,true,,3311,129,20,20,http://127.0.0.1:8000/api/venues/,2880,0,0
+1796219814550,3120,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-33,text,true,,3464,257,19,19,http://127.0.0.1:8000/api/venues/,1,0,0
+1796219814550,1,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-33,,true,,153,128,19,19,http://127.0.0.1:8000/api/venues,1,0,0
+1796219814551,3119,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-33,text,true,,3311,129,19,19,http://127.0.0.1:8000/api/venues/,3119,0,0
+1796219814558,3871,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-36,text,true,,3464,257,18,18,http://127.0.0.1:8000/api/venues/,1,0,0
+1796219814558,1,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-36,,true,,153,128,18,18,http://127.0.0.1:8000/api/venues,1,0,0
+1796219814559,3870,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-36,text,true,,3311,129,18,18,http://127.0.0.1:8000/api/venues/,3870,0,0
+1796219814571,3861,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-37,text,true,,3464,257,17,17,http://127.0.0.1:8000/api/venues/,0,0,0
+1796219814571,0,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-37,,true,,153,128,17,17,http://127.0.0.1:8000/api/venues,0,0,0
+1796219814571,3861,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-37,text,true,,3311,129,17,17,http://127.0.0.1:8000/api/venues/,3861,0,0
+1796219814689,3951,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-35,text,true,,3464,257,16,16,http://127.0.0.1:8000/api/venues/,1,0,0
+1796219814689,1,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-35,,true,,153,128,16,16,http://127.0.0.1:8000/api/venues,1,0,0
+1796219814690,3950,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-35,text,true,,3311,129,16,16,http://127.0.0.1:8000/api/venues/,3950,0,0
+1796219816013,2824,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-39,text,true,,3464,257,15,15,http://127.0.0.1:8000/api/venues/,1,0,0
+1796219816013,1,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-39,,true,,153,128,15,15,http://127.0.0.1:8000/api/venues,1,0,0
+1796219816014,2823,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-39,text,true,,3311,129,15,15,http://127.0.0.1:8000/api/venues/,2823,0,0
+1796219815992,2846,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-50,text,true,,3464,257,15,15,http://127.0.0.1:8000/api/venues/,1,0,0
+1796219815992,1,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-50,,true,,153,128,15,15,http://127.0.0.1:8000/api/venues,1,0,0
+1796219815993,2845,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-50,text,true,,3311,129,15,15,http://127.0.0.1:8000/api/venues/,2845,0,0
+1796219815848,2990,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-41,text,true,,3464,257,13,13,http://127.0.0.1:8000/api/venues/,3,0,0
+1796219815848,3,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-41,,true,,153,128,13,13,http://127.0.0.1:8000/api/venues,3,0,0
+1796219815851,2987,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-41,text,true,,3311,129,13,13,http://127.0.0.1:8000/api/venues/,2987,0,0
+1796219815873,2965,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-40,text,true,,3464,257,13,13,http://127.0.0.1:8000/api/venues/,1,0,0
+1796219815873,1,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-40,,true,,153,128,13,13,http://127.0.0.1:8000/api/venues,1,0,0
+1796219815874,2964,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-40,text,true,,3311,129,13,13,http://127.0.0.1:8000/api/venues/,2964,0,0
+1796219815874,2964,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-46,text,true,,3464,257,11,11,http://127.0.0.1:8000/api/venues/,1,0,0
+1796219815874,1,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-46,,true,,153,128,11,11,http://127.0.0.1:8000/api/venues,1,0,0
+1796219815875,2963,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-46,text,true,,3311,129,11,11,http://127.0.0.1:8000/api/venues/,2963,0,0
+1796219815864,2975,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-38,text,true,,3464,257,10,10,http://127.0.0.1:8000/api/venues/,1,0,0
+1796219815864,1,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-38,,true,,153,128,10,10,http://127.0.0.1:8000/api/venues,1,0,0
+1796219815865,2974,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-38,text,true,,3311,129,10,10,http://127.0.0.1:8000/api/venues/,2974,0,0
+1796219814997,3842,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-34,text,true,,3464,257,9,9,http://127.0.0.1:8000/api/venues/,1,0,0
+1796219814997,1,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-34,,true,,153,128,9,9,http://127.0.0.1:8000/api/venues,1,0,0
+1796219814998,3841,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-34,text,true,,3311,129,9,9,http://127.0.0.1:8000/api/venues/,3841,0,0
+1796219814694,4145,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-43,text,true,,3464,257,8,8,http://127.0.0.1:8000/api/venues/,1,0,0
+1796219814694,1,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-43,,true,,153,128,8,8,http://127.0.0.1:8000/api/venues,1,0,0
+1796219814695,4144,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-43,text,true,,3311,129,8,8,http://127.0.0.1:8000/api/venues/,4144,0,0
+1796219815858,2982,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-42,text,true,,3464,257,7,7,http://127.0.0.1:8000/api/venues/,1,0,0
+1796219815858,1,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-42,,true,,153,128,7,7,http://127.0.0.1:8000/api/venues,1,0,0
+1796219815859,2981,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-42,text,true,,3311,129,7,7,http://127.0.0.1:8000/api/venues/,2981,0,0
+1796219816294,2744,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-48,text,true,,3464,257,6,6,http://127.0.0.1:8000/api/venues/,2,0,0
+1796219816294,2,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-48,,true,,153,128,6,6,http://127.0.0.1:8000/api/venues,2,0,0
+1796219816296,2742,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-48,text,true,,3311,129,6,6,http://127.0.0.1:8000/api/venues/,2742,0,0
+1796219816042,2997,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-28,text,true,,3464,257,5,5,http://127.0.0.1:8000/api/venues/,1,0,0
+1796219816042,1,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-28,,true,,153,128,5,5,http://127.0.0.1:8000/api/venues,1,0,0
+1796219816043,2996,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-28,text,true,,3311,129,5,5,http://127.0.0.1:8000/api/venues/,2996,0,0
+1796219817068,2178,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-32,text,true,,3464,257,4,4,http://127.0.0.1:8000/api/venues/,1,0,0
+1796219817068,1,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-32,,true,,153,128,4,4,http://127.0.0.1:8000/api/venues,1,0,0
+1796219817069,2177,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-32,text,true,,3311,129,4,4,http://127.0.0.1:8000/api/venues/,2177,0,0
+1796219817067,2995,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-45,text,true,,3464,257,3,3,http://127.0.0.1:8000/api/venues/,1,0,0
+1796219817067,1,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-45,,true,,153,128,3,3,http://127.0.0.1:8000/api/venues,1,0,0
+1796219817068,2994,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-45,text,true,,3311,129,3,3,http://127.0.0.1:8000/api/venues/,2994,0,0
+1796219817278,2784,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-44,text,true,,3464,257,3,3,http://127.0.0.1:8000/api/venues/,2,0,0
+1796219817278,2,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-44,,true,,153,128,3,3,http://127.0.0.1:8000/api/venues,2,0,0
+1796219817280,2782,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-44,text,true,,3311,129,3,3,http://127.0.0.1:8000/api/venues/,2782,0,0
+1796219817279,2987,GET REST Endpoint,200,OK,50 Concurrent REST API Users 1-47,text,true,,3464,257,1,1,http://127.0.0.1:8000/api/venues/,1,0,0
+1796219817279,1,GET REST Endpoint-0,307,Temporary Redirect,50 Concurrent REST API Users 1-47,,true,,153,128,1,1,http://127.0.0.1:8000/api/venues,1,0,0
+1796219817280,2986,GET REST Endpoint-1,200,OK,50 Concurrent REST API Users 1-47,text,true,,3311,129,1,1,http://127.0.0.1:8000/api/venues/,2986,0,0
